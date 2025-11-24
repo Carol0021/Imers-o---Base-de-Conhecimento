@@ -1,0 +1,80 @@
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+
+  header h1 {
+    text-align: center;
+    margin-bottom: 0.5rem;
+  }
+
+  header div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  div input {
+    max-width: 70%;
+  }
+
+  main {
+    padding: 0 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+
+  header {
+    padding: 1rem;
+    position: relative;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+    white-space: normal; 
+  }
+
+  header div {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  div input {
+    max-width: 100%;
+    margin-right: 0;
+    font-size: 1.1rem;
+  }
+
+  #botao-busca {
+    width: 100%; 
+    padding: 0.8rem;
+  }
+
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+
+  article h2 {
+    font-size: 1.4rem;
+  }
+
+  article:hover {
+    transform: none;
+  }
+
+  .footer {
+    display: block; 
+    position: relative;
+    text-align: center;
+    padding-bottom: 2rem;
+  }
+
+  .footer-links {
+    flex-direction: column; 
+    gap: 10px;
+  }
+}
